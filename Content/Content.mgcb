@@ -1,0 +1,17 @@
+# This file is for your game content, referenced by your solution.
+# To learn more about the MonoGame Content Pipeline, see:
+# https://docs.monogame.net/articles/tools/mgcb.html
+
+# Do not modify this file manually.
+
+/outputDir:bin/$(Platform)
+/intermediateDir:obj/$(Platform)
+/platform:DesktopGL
+/config:
+/profile:Reach
+/compress:False
+
+#begin Fonts/DefaultFont.spritefont
+/importer:FontDescriptionImporter
+/processor:FontDescriptionProcessor
+/build:Fonts/DefaultFont.spritefont
